@@ -128,6 +128,7 @@ Processing Unit (GPU).
 * [WebGL Support Stats](https://webglstats.com/) - Interactive dashboard showing the support for WebGL features in different browsers and devices.
 * [WebGL Texture Tester](http://toji.github.io/texture-tester/) - Attempts to load one of every texture format supported by WebGL, intended to quickly show which formats your browser/device supports.
 * [Web Tracing Framework](http://google.github.io/tracing-framework/index.html) - Set of libraries, tools, and visualizers for the tracing and investigation of complex web applications.
+* [ClickAndSay 3D Feedback](https://clickandsay.com/en/for-3d-websites) - Client feedback pins on WebGL scenes (Three.js, Babylon.js, PlayCanvas) that stay on the clicked part, save the camera pose and capture the canvas without preserveDrawingBuffer.
 
 #### Chrome Specific Tools/Debugger
 
